@@ -21,3 +21,6 @@ Start-Service ssh-agent
 
 # Add your private key to the agent (replace filename if using id_rsa)
 ssh-add $env:USERPROFILE\.ssh\id_ed25519
+
+
+Uso de fecht
