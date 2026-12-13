@@ -24,3 +24,5 @@ ssh-add $env:USERPROFILE\.ssh\id_ed25519
 
 
 Uso de fecht
+
+cambio desde mi rama local llamada developer01
